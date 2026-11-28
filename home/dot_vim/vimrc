@@ -5,9 +5,6 @@ vim9script
 # Create .swp files in one central directory
 set directory=$HOME/.vim/swapfiles//
 
-# Treat underscore '_' as word boundary:
-set iskeyword-=_
-
 # Encoding
 set encoding=utf-8
 scriptencoding utf-8
@@ -256,6 +253,8 @@ plug#begin('~/.vim/plugs')
     Plug 'alker0/chezmoi.vim'
     # Highlight Ansible yaml files
     Plug 'pearofducks/ansible-vim'
+    # Easily move inside camelCase or snake_case words
+    Plug 'bkad/CamelCaseMotion'
 plug#end()
 
 
@@ -273,3 +272,19 @@ autocmd BufNewFile,BufRead *dot_ssh/config   set filetype=sshconfig
 autocmd BufNewFile,BufRead */zshrc.d/*,*/dot_zshrc   set filetype=zsh
 autocmd BufNewFile,BufRead */dot_local/bin/*   set filetype=sh
 autocmd BufNewFile,BufRead */lib/*-lib   set filetype=sh
+
+# Set up CamelCaseMotion plugin
+map <silent> w <Plug>CamelCaseMotion_w
+map <silent> b <Plug>CamelCaseMotion_b
+map <silent> e <Plug>CamelCaseMotion_e
+map <silent> ge <Plug>CamelCaseMotion_ge
+sunmap w
+sunmap b
+sunmap e
+sunmap ge
+omap <silent> iw <Plug>CamelCaseMotion_iw
+xmap <silent> iw <Plug>CamelCaseMotion_iw
+omap <silent> ib <Plug>CamelCaseMotion_ib
+xmap <silent> ib <Plug>CamelCaseMotion_ib
+omap <silent> ie <Plug>CamelCaseMotion_ie
+xmap <silent> ie <Plug>CamelCaseMotion_ie
