@@ -236,7 +236,7 @@ plug#begin('~/.vim/plugs')
     Plug 'itchyny/lightline.vim'
     # Nice commenting and uncommenting
     Plug 'scrooloose/nerdcommenter'
-   # Easily align source code of .md or .tex tables
+    # Easily align source code of .md or .tex tables
     Plug 'junegunn/vim-easy-align'
     # Asynchronous Lint Engine
     Plug 'dense-analysis/ale'
@@ -254,6 +254,8 @@ plug#begin('~/.vim/plugs')
     Plug 'phelipetls/vim-hugo'
     # Highlight chezmoi template syntax
     Plug 'alker0/chezmoi.vim'
+    # Highlight Ansible yaml files
+    Plug 'pearofducks/ansible-vim'
 plug#end()
 
 
