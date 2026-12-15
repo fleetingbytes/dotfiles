@@ -8,3 +8,7 @@
     refreshPeriod = "168h"
     [".local/share/zap".clone]
         args = ["-b", "master"]
+[".config/xkb/symbols/cz_colemak"]
+    type = "file"
+    url = "https://raw.githubusercontent.com/fleetingbytes/colemak-dh-cz/master/xkb/symbols/cz_colemak"
+    refreshPeriod = "168h"
